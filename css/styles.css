@@ -63,9 +63,10 @@ body{
 .brand{
   margin:0;
   padding:.75rem 0;
-  font-size:1.5rem;
-  font-weight: 700;
-  letter-spacing: -0.5px;
+  font-size:4rem;
+  font-weight: 900;
+  letter-spacing: -1px;
+  font-family: 'Comic Sans MS', 'Comic Sans', cursive;
   animation: slideInLeft 0.6s ease-out;
   background: linear-gradient(135deg, var(--accent) 0%, #ff6a4a 100%);
   -webkit-background-clip: text;
